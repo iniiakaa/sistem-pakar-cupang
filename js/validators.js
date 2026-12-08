@@ -1,0 +1,6 @@
+window.SPC=window.SPC||{};SPC.validators={
+  decimal(v){if(typeof v==="string")v=v.trim().replace(',', '.');if(v===""||v==null)return null;const n=Number(v);return Number.isFinite(n)?n:null},
+  validateRange(field,value,range){if(value==null)return {ok:true,unverified:true};const n=SPC.validators.decimal(value);if(n==null)return {ok:false,reason:"Format angka tidak valid"};if(n<range[0]||n>range[1])return {ok:false,n,reason:"Nilai di luar rentang wajar"};return {ok:true,n}},
+  validateDoseText(text){const s=String(text||"").toLowerCase();const hasNumberUnit=/(\d+(?:[.,]\d+)?)\s*(mg|ml|gram|sdt|tetes|ppt)/.test(s);const hasGaram=/\bgaram\b/.test(s);if(hasNumberUnit||hasGaram)return {ok:false,message:"Teks mengandung pola dosis atau bahan yang belum tervalidasi dan tidak boleh disimpan."};return {ok:true}},
+  validateBackup(data){if(!data||typeof data!=="object"||!data.schemaVersion||!data.kb||!data.config||!Array.isArray(data.kb.rules))return {ok:false,message:"Struktur cadangan tidak sesuai skema SPC."};return {ok:true,summary:"Berisi basis pengetahuan, konfigurasi, riwayat, audit, pengaturan, dan autentikasi bila tersedia."}}
+};

@@ -1,0 +1,133 @@
+:root {
+  /* Light Theme (Default): Pure Monochrome Gallery White & Rich Ink */
+  --bg: #f4f4f4;
+  --surface: #ffffff;
+  --surface-subtle: #eaeaea;
+  --surface-raised: #ffffff;
+
+  --ink: #121212;
+  --ink-secondary: #383838;
+  --ink-muted: #5c5c5c;
+
+  --accent: #121212;
+  --accent-hover: #2b2b2b;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(18, 18, 18, 0.07);
+  --accent-border: rgba(18, 18, 18, 0.36);
+
+  /* Monochrome semantic tiers (distinguished by shade, border & icon) */
+  --ok: #262626;
+  --ok-soft: #efefef;
+  --ok-text: #121212;
+  --ok-border: rgba(18, 18, 18, 0.24);
+
+  --warn: #1f1f1f;
+  --warn-soft: #e6e6e6;
+  --warn-text: #121212;
+  --warn-border: rgba(18, 18, 18, 0.44);
+
+  --danger: #000000;
+  --danger-soft: #dddddd;
+  --danger-text: #000000;
+  --danger-border: rgba(0, 0, 0, 0.72);
+
+  --line: rgba(18, 18, 18, 0.14);
+  --line-strong: rgba(18, 18, 18, 0.28);
+  --backdrop: rgba(0, 0, 0, 0.54);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-dialog: 0 24px 64px rgba(0, 0, 0, 0.22);
+
+  /* Betta illustration monochrome ink tones */
+  --betta-body: #141414;
+  --betta-fin-1: #303030;
+  --betta-fin-2: #525252;
+  --betta-fin-highlight: #121212;
+  --betta-water-line: rgba(18, 18, 18, 0.16);
+
+  /* Typography (100% offline-first, no CDN dependency) */
+  --font-display: "Bahnschrift", "DIN Alternate", "Segoe UI Variable Display", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-body: "Segoe UI Variable Text", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", ui-sans-serif, sans-serif;
+
+  /* Geometry — soft rounded curvature tiered by hierarchy */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+
+  /* Spacing scale (8px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Motion tokens — crisp deceleration + subtle elastic bounce */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-std: cubic-bezier(0.2, 0, 0, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-bounce-soft: cubic-bezier(0.28, 1.32, 0.56, 1);
+  --dur-exit: 140ms;
+  --dur-fast: 180ms;
+  --dur-med: 260ms;
+  --dur-slow: 360ms;
+
+  --focus: #121212;
+  --focus-ring: rgba(18, 18, 18, 0.22);
+  --container: 1120px;
+
+  --print-text: #111111;
+  --print-border: #777777;
+  --print-strong-border: #333333;
+}
+
+:root.dark {
+  /* Dark Theme: Pure Monochrome Obsidian & Chalk White */
+  --bg: #0e0e0e;
+  --surface: #171717;
+  --surface-subtle: #222222;
+  --surface-raised: #262626;
+
+  --ink: #f5f5f5;
+  --ink-secondary: #d0d0d0;
+  --ink-muted: #9c9c9c;
+
+  --accent: #f5f5f5;
+  --accent-hover: #dcdcdc;
+  --accent-ink: #0e0e0e;
+  --accent-soft: rgba(245, 245, 245, 0.11);
+  --accent-border: rgba(245, 245, 245, 0.42);
+
+  --ok: #e5e5e5;
+  --ok-soft: #232323;
+  --ok-text: #f0f0f0;
+  --ok-border: rgba(255, 255, 255, 0.24);
+
+  --warn: #ededed;
+  --warn-soft: #2b2b2b;
+  --warn-text: #f5f5f5;
+  --warn-border: rgba(255, 255, 255, 0.44);
+
+  --danger: #ffffff;
+  --danger-soft: #333333;
+  --danger-text: #ffffff;
+  --danger-border: rgba(255, 255, 255, 0.72);
+
+  --line: rgba(255, 255, 255, 0.14);
+  --line-strong: rgba(255, 255, 255, 0.28);
+  --backdrop: rgba(0, 0, 0, 0.76);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-dialog: 0 28px 72px rgba(0, 0, 0, 0.65);
+
+  --betta-body: #f0f0f0;
+  --betta-fin-1: #cccccc;
+  --betta-fin-2: #999999;
+  --betta-fin-highlight: #ffffff;
+  --betta-water-line: rgba(255, 255, 255, 0.18);
+
+  --focus: #ffffff;
+  --focus-ring: rgba(255, 255, 255, 0.26);
+}

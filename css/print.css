@@ -1,0 +1,48 @@
+@media print {
+  body {
+    background: #ffffff;
+    color: var(--print-text);
+  }
+
+  .topbar,
+  .footer,
+  .no-print,
+  .toolbar button,
+  .toolbar a.btn,
+  .banner.info,
+  .theme-toggle {
+    display: none !important;
+  }
+
+  .shell {
+    max-width: none;
+    padding: 0;
+  }
+
+  .card,
+  .severity-header,
+  .cause-item,
+  .accordion {
+    border-color: var(--print-border);
+    background: #ffffff;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  .banner.warning,
+  .banner.danger {
+    color: var(--print-text);
+    border: 1.5px solid var(--print-strong-border);
+    background: #ffffff;
+  }
+
+  .tag {
+    border: 1px solid var(--print-border);
+    background: #ffffff;
+    color: var(--print-text) !important;
+  }
+
+  a {
+    text-decoration: none;
+  }
+}
